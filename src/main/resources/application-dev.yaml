@@ -1,0 +1,6 @@
+spring:
+data:
+mongodb:
+uri: "mongodb+srv://chhallanina_db_user:Naman_123@cluster0.aehjumb.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+database: jornaldb
+auto-index-creation: true
